@@ -1,0 +1,32 @@
+{
+  "aotspeeches.erwin": {
+    "sounds": [
+      "aotspeeches/erwin"
+    ]
+  },
+  "aotvocals.erwin_hello": {
+    "sounds": [
+      "vocals/erwin_hello"
+    ]
+  },
+  "aotspeeches.eren_speech": {
+    "sounds": [
+      "aotspeeches/eren_speech"
+    ]
+  },
+  "aotvocals.hangezoe": {
+    "sounds": [
+      "vocals/hangezoe"
+    ]
+  },
+  "aotvocals.levi": {
+    "sounds": [
+      "vocals/levi"
+    ]
+  },
+  "aotvocals.sasha": {
+    "sounds": [
+      "vocals/sasha"
+    ]
+  }
+}
